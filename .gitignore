@@ -1,0 +1,23 @@
+# Build outputs
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+
+# CMake
+build/
+CMakeFiles/
+CMakeCache.txt
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp

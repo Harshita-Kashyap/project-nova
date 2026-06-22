@@ -1,0 +1,89 @@
+LEXER TEST CASES
+
+1. Basic variable declaration
+Input:
+let x = 10;
+
+Expected:
+LET
+IDENTIFIER
+ASSIGN
+NUMBER
+SEMICOLON
+EOF
+
+2. Arithmetic expression
+Input:
+let sum = a + b * c;
+
+Expected:
+LET
+IDENTIFIER
+ASSIGN
+IDENTIFIER
+PLUS
+IDENTIFIER
+STAR
+IDENTIFIER
+SEMICOLON
+EOF
+
+3. Print statement
+Input:
+print(sum);
+
+Expected:
+PRINT
+LEFT_PAREN
+IDENTIFIER
+RIGHT_PAREN
+SEMICOLON
+EOF
+
+4. If statement
+Input:
+if x > y {
+    print(x);
+}
+
+Expected:
+IF
+IDENTIFIER
+GREATER
+IDENTIFIER
+LEFT_BRACE
+PRINT
+LEFT_PAREN
+IDENTIFIER
+RIGHT_PAREN
+SEMICOLON
+RIGHT_BRACE
+EOF
+
+5. While loop
+Input:
+while x < 100 {
+    x = x + 1;
+}
+
+Expected:
+WHILE
+IDENTIFIER
+LESS
+NUMBER
+LEFT_BRACE
+IDENTIFIER
+ASSIGN
+IDENTIFIER
+PLUS
+NUMBER
+SEMICOLON
+RIGHT_BRACE
+EOF
+
+6. Invalid character
+Input:
+let x = 10 @;
+
+Expected:
+Lexer Error at line 1: Unexpected character '@'
